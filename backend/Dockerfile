@@ -1,7 +1,7 @@
 # syntax = docker/dockerfile:1 指定 Dockerfile 使用的語法解析器
 
 # Adjust NODE_VERSION as desired 設定 Node.js 版本
-ARG NODE_VERSION=20.11.0
+ARG NODE_VERSION=22.24.0
 FROM node:${NODE_VERSION}-slim as base
 
 LABEL fly_launch_runtime="NestJS"

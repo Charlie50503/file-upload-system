@@ -1,5 +1,5 @@
 # Base image
-FROM node:20.11.0-alpine3.18 as build
+FROM node:22.24.0-alpine as build
 
 # Create app directory
 WORKDIR /usr/src/app

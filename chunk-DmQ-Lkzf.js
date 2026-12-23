@@ -1,0 +1,1 @@
+import{W as wn}from"./chunk-5oAk3Wri.js";import{Kn as w,mt as S}from"./main-7Z5BNKWI.js";var c=(()=>{class t{constructor(r){this.dialog=r}setUserInfo(r){this._user=r}getUserInfo(){return this._user}static{this.ɵfac=function(s){return new(s||t)(w(wn))}}static{this.ɵprov=S({token:t,factory:t.ɵfac,providedIn:`root`})}}return t})();export{c as t};
